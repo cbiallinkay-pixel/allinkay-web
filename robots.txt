@@ -3,3 +3,5 @@ Allow: /
 Disallow: /panel.html
 Disallow: /gestion-allinkay.html
 Disallow: /admin/
+
+Sitemap: https://fundacionintegralallinkay.org/sitemap.xml
