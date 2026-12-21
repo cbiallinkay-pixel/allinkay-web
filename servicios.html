@@ -20,30 +20,79 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "MedicalClinic",
-      "name": "Fundación Integral Allin Kay",
-      "url": "https://fundacionintegralallinkay.org/servicios.html",
-      "telephone": "+593988282747",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Lino Curima OE6-60 y Joaquín Tipantuña, sector Barrionuevo",
-        "addressLocality": "Quito",
-        "addressRegion": "Pichincha",
-        "addressCountry": "EC"
-      },
-      "areaServed": "Sur de Quito, Ecuador",
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Servicios de Salud y Apoyo Social",
-        "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Atención psicológica individual y grupal (Psicología)" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Atención Medicina General" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Psicopedagogía" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Trabajo Social" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Atención médica a domicilio" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Talleres Educativos y Psicoeducativos" } }
-        ]
-      }
+      "@graph": [
+        {
+          "@type": "MedicalClinic",
+          "name": "Fundación Integral Allin Kay",
+          "url": "https://fundacionintegralallinkay.org/servicios.html",
+          "telephone": "+593988282747",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Lino Curima OE6-60 y Joaquín Tipantuña, sector Barrionuevo",
+            "addressLocality": "Quito",
+            "addressRegion": "Pichincha",
+            "addressCountry": "EC"
+          },
+          "areaServed": "Sur de Quito, Ecuador",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Servicios de Salud y Apoyo Social",
+            "itemListElement": [
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Atención psicológica individual y grupal (Psicología)" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Atención Medicina General" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Psicopedagogía" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Trabajo Social" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Atención médica a domicilio" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Talleres Educativos y Psicoeducativos" } }
+            ]
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Dónde atienden servicios de Psicología, Psicopedagogía, Medicina General y Trabajo Social en el sur de Quito?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La Fundación Integral Allin Kay atiende en el sur de Quito, en las calles Lino Curima OE6-60 y Joaquín Tipantuña, sector Barrionuevo."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cuáles son los horarios de atención de la Fundación Integral Allin Kay?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Atendemos los lunes de 9:30 a.m. a 3:30 p.m., de martes a viernes de 9:00 a.m. a 5:00 p.m., y los sábados de 8:00 a.m. a 1:00 p.m. Los domingos permanecemos cerrados."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿A quiénes están dirigidos los servicios de Psicología y Psicopedagogía?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "En Psicología atendemos a niñas, niños, adolescentes, personas adultas y familias. En Psicopedagogía acompañamos a niñas, niños y adolescentes en evaluación e intervención en aprendizaje, atención, memoria y lectoescritura."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Ofrecen Medicina General y atención médica a domicilio en el sur de Quito?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí. Brindamos consulta médica general preventiva y de seguimiento en nuestras instalaciones y visitas médicas domiciliarias previamente coordinadas en el sur de Quito para personas con movilidad reducida, adultos mayores, niñas, niños y familias."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cómo puedo agendar una cita o solicitar orientación de Trabajo Social?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Puede escribirnos o llamarnos directamente al +593 98 828 2747 (WhatsApp) o al correo fundacionallinkay.ec.web@gmail.com para coordinar su cita en Psicología, Psicopedagogía, Medicina General o Trabajo Social."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
     <!-- Google Analytics -->
@@ -138,6 +187,36 @@
                 </div>
             </div>
         </div>
+
+        <section class="faq-section" id="preguntas-frecuentes">
+            <div class="faq-header">
+                <span class="transparencia-badge"><i class="fa-solid fa-circle-question"></i> Preguntas frecuentes</span>
+                <h2>Dudas comunes sobre nuestra atención en el Sur de Quito</h2>
+                <p>Información rápida sobre ubicación, horarios y citas en Psicología, Psicopedagogía, Medicina General y Trabajo Social.</p>
+            </div>
+            <div class="faq-list">
+                <details class="faq-item" open>
+                    <summary>¿Dónde atienden servicios de Psicología, Psicopedagogía, Medicina General y Trabajo Social en el sur de Quito?</summary>
+                    <p>La <strong>Fundación Integral Allin Kay</strong> atiende en el <strong>sur de Quito</strong>, en las calles <strong>Lino Curima OE6-60 y Joaquín Tipantuña, sector Barrionuevo</strong>.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>¿Cuáles son los horarios de atención?</summary>
+                    <p>Atendemos los <strong>lunes</strong> de 9:30 a.m. a 3:30 p.m., de <strong>martes a viernes</strong> de 9:00 a.m. a 5:00 p.m., y los <strong>sábados</strong> de 8:00 a.m. a 1:00 p.m. (domingos cerrado).</p>
+                </details>
+                <details class="faq-item">
+                    <summary>¿A quiénes atienden en Psicología y Psicopedagogía?</summary>
+                    <p>En <strong>Psicología</strong> brindamos atención individual, familiar e infantil a niñas, niños, adolescentes, adultos y adultos mayores. En <strong>Psicopedagogía</strong> evaluamos y acompañamos a niñas, niños y adolescentes en dificultades de aprendizaje, atención, memoria y lectoescritura.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>¿Ofrecen Medicina General y consultas médicas a domicilio?</summary>
+                    <p>Sí. Realizamos consultas de <strong>Medicina General</strong> en nuestro centro y visitas médicas a domicilio previamente coordinadas en el sur de Quito para personas con movilidad reducida, adultos mayores, niñas, niños y familias.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>¿Cómo agendar una cita o solicitar apoyo de Trabajo Social?</summary>
+                    <p>Escríbenos o llámanos directamente por WhatsApp al <a href="https://wa.me/593988282747" target="_blank" rel="noopener">+593 98 828 2747</a> o al correo <a href="mailto:fundacionallinkay.ec.web@gmail.com">fundacionallinkay.ec.web@gmail.com</a>.</p>
+                </details>
+            </div>
+        </section>
     </main>
 
     <!-- Modal informativo de servicios -->
